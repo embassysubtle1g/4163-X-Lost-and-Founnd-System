@@ -10,7 +10,7 @@
 
 本影片展示「尋物雷達（Lost-and-Found-System）」專題，介紹系統的主要功能與操作方式。
 
-[![尋物雷達專題展示影片](https://img.youtube.com/vi/SkvZbWPsRm8/maxresdefault.jpg)](https://youtu.be/SkvZbWPsRm8?si=JP689aSJltafFLVR)
+[![尋物雷達專題展示影片](https://img.youtube.com/vi/zxv8zAfkPV8/maxresdefault.jpg)](https://youtu.be/zxv8zAfkPV8)
 
 ## 問題背景與專題目標
 
